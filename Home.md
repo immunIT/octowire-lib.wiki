@@ -15,6 +15,7 @@ This Wiki includes everything needed to interact with the Octowire hardware usin
 - [octowire.uart module](#octowireuart-module)
 - [octowire.uled module](#octowireuled-module)
 - [octowire.mci module](#octowiremci-module)
+- [octowire.pwm module](#octowirepwm-module)
 - [Utils](#utils)
     - [utils.serial_utils](#utilsserial_utils)
     - [utils.Logger](#utilslogger)
