@@ -116,7 +116,7 @@ This package contains functions to facilitate the detection of and connection to
 -----------------------------
 ### utils.Logger
 
-The ```utils.Logger``` class provides helper functions to follow the printing format expected by the [octowire-framework](https://bitbucket.org/octowire/octowire-framework/) for any module.
+The ```utils.Logger``` class provides helper functions to follow the printing format expected by the [octowire-framework](https://github.com/immunIT/octowire-framework) for any module.
 
 [Logger](octowire.utils.logger)
 
