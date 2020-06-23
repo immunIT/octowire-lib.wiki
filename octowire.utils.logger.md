@@ -87,5 +87,5 @@ my_logger.handle("Header.", my_logger.HEADER)
 my_logger.handle("This is a warning.", my_logger.WARNING)
 
 # Print a table
-my_logger.print_tabulate(data=[{"Firstname": "John", "Lastname": "Doe"}, {"Firstname": "Jane", "Lastname": "Doe"}], headers=headers={"Firstname": "Firstname", "Lastname": "Lastname"})
+my_logger.print_tabulate(data=[{"Firstname": "John", "Lastname": "Doe"}, {"Firstname": "Jane", "Lastname": "Doe"}], headers={"Firstname": "Firstname", "Lastname": "Lastname"})
 ```
