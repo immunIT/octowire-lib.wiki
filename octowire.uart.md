@@ -112,7 +112,7 @@ if s_octowire is not None:
 
     # 2nd example: Send and receive bytes over the UART interface
     # Send 5 Bytes
-    uart_instance.transmit(b'\x48 \x65 \x6c \x6c \x6f')
+    uart_instance.transmit(b'\x48\x65\x6c\x6c\x6f')
     # Get available size (waiting to be read) from the UART buffer.
     resp_len = uart_instance.in_waiting()
     # Read the response
