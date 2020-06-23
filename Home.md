@@ -27,7 +27,7 @@ This Wiki includes everything needed to interact with the Octowire hardware usin
 
 The Octowire superclass.
 
-[octowire module](octowire/octowire.md)
+[octowire module](octowire.octowire)
 
 
 -----------------------------
@@ -35,7 +35,7 @@ The Octowire superclass.
 
 The GPIO protocol class.
 
-[GPIO module](octowire/gpio.md)
+[GPIO module](octowire.gpio)
 
 
 -----------------------------
@@ -43,7 +43,7 @@ The GPIO protocol class.
 
 The I2C protocol class.
 
-[I2C module](octowire/i2c.md)
+[I2C module](octowire.i2c)
 
 
 -----------------------------
@@ -51,7 +51,7 @@ The I2C protocol class.
 
 The Logic analyzer class.
 
-[Logic Analyzer module](octowire/logic.md)
+[Logic Analyzer module](octowire.logic)
 
 
 -----------------------------
@@ -59,7 +59,7 @@ The Logic analyzer class.
 
 The SPI protocol class.
 
-[SPI module](octowire/spi.md)
+[SPI module](octowire.spi)
 
 
 -----------------------------
@@ -67,7 +67,7 @@ The SPI protocol class.
 
 The time class (for Octowire’s internal clock).
 
-[Time module](octowire/time.md)
+[Time module](octowire.time)
 
 
 -----------------------------
@@ -75,7 +75,7 @@ The time class (for Octowire’s internal clock).
 
 The UART protocol class.
 
-[UART module](octowire/uart.md)
+[UART module](octowire.uart)
 
 
 -----------------------------
@@ -83,7 +83,7 @@ The UART protocol class.
 
 The user LED class.
 
-[ULED module](octowire/uled.md)
+[ULED module](octowire.uled)
 
 
 -----------------------------
@@ -91,7 +91,7 @@ The user LED class.
 
 The user LED class.
 
-[MCI module](octowire/mci.md)
+[MCI module](octowire.mci)
 
 
 -----------------------------
@@ -101,7 +101,7 @@ The user LED class.
 
 This package contains functions to facilitate the detection of and connection to the Octowire hardware.
 
-[serial_utils](octowire/utils/serial_utils.md)
+[serial_utils](octowire.utils.serial_utils)
 
 
 -----------------------------
@@ -109,7 +109,7 @@ This package contains functions to facilitate the detection of and connection to
 
 The ```utils.Logger``` class provides helper functions to follow the printing format expected by the [octowire-framework](https://bitbucket.org/octowire/octowire-framework/) for any module.
 
-[Logger](octowire/utils/logger.md)
+[Logger](octowire.utils.logger)
 
 
 -----------------------------
@@ -117,4 +117,4 @@ The ```utils.Logger``` class provides helper functions to follow the printing fo
 
 A simple color class to print in different colors.
 
-[Colors](octowire/utils/colors.md)
+[Colors](octowire.utils.colors)
