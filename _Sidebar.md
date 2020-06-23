@@ -11,7 +11,7 @@
 - [octowire.spi module](./octowire.spi)
 - [octowire.i2c module](./octowire.i2c)
 - [octowire.mci module](./octowire.mci)
-- [Utils](./%3Autils)
+- [Utils](./#utils)
     - [utils.serial_utils](./octowire.utils.serial_utils)
     - [utils.Logger](./octowire.utils.logger)
     - [utils.Colors](./octowire.utils.colors)
