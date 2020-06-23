@@ -1,6 +1,6 @@
 **Table of Contents**
 
-- [octowire.octowire module](/wiki#octowireoctowire-module)
+- [octowire.octowire module](./wiki#octowireoctowire-module)
 - [octowire.time module](#octowiretime-module)
 - [octowire.uled module](#octowireuled-module)
 - [octowire.gpio module](#octowiregpio-module)
