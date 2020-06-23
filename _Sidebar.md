@@ -13,5 +13,5 @@
 - [octowire.mci module](#octowiremci)
 - [Utils](./%3Autils)
     - [utils.serial_utils](./octowire.utils.serial_utils)
-    - [utils.Logger](./utils.logger)
-    - [utils.Colors](./utils.colors)
+    - [utils.Logger](./octowire.utils.logger)
+    - [utils.Colors](./octowire.utils.colors)
