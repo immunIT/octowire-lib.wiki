@@ -5,6 +5,24 @@ Welcome to the octowire-lib Wiki!
 This Wiki includes everything needed to interact with the Octowire hardware using the octowire library.
 
 
+**Table of Contents**
+
+- [octowire.octowire module](#octowireoctowire-module)
+- [octowire.time module](#octowiretime-module)
+- [octowire.uled module](#octowireuled-module)
+- [octowire.gpio module](#octowiregpio-module)
+- [octowire.logic module](#octowirelogic-module)
+- [octowire.pwm module](#octowirepwm-module)
+- [octowire.uart module](#octowireuart-module)
+- [octowire.spi module](#octowirespi-module)
+- [octowire.i2c module](#octowirei2c-module)
+- [octowire.mci module](#octowiremci-module)
+- [Utils](#utils)
+    - [utils.serial_utils](#utilsserial_utils)
+    - [utils.Logger](#utilslogger)
+    - [utils.Colors](#utilscolors)
+
+
 -----------------------------
 ## octowire.octowire module
 
