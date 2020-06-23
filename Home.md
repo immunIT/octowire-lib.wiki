@@ -7,15 +7,15 @@ This Wiki includes everything needed to interact with the Octowire hardware usin
 **Table of Contents**
 
 - [octowire.octowire module](#octowireoctowire-module)
-- [octowire.gpio module](#octowiregpio-module)
-- [octowire.i2c module](#octowirei2c-module)
-- [octowire.logic module](#octowirelogic-module)
-- [octowire.spi module](#octowirespi-module)
 - [octowire.time module](#octowiretime-module)
-- [octowire.uart module](#octowireuart-module)
 - [octowire.uled module](#octowireuled-module)
-- [octowire.mci module](#octowiremci-module)
+- [octowire.gpio module](#octowiregpio-module)
+- [octowire.logic module](#octowirelogic-module)
 - [octowire.pwm module](#octowirepwm-module)
+- [octowire.uart module](#octowireuart-module)
+- [octowire.spi module](#octowirespi-module)
+- [octowire.i2c module](#octowirei2c-module)
+- [octowire.mci module](#octowiremci-module)
 - [Utils](#utils)
     - [utils.serial_utils](#utilsserial_utils)
     - [utils.Logger](#utilslogger)
@@ -32,51 +32,11 @@ The Octowire superclass.
 
 
 -----------------------------
-## octowire.gpio module
-
-The GPIO protocol class.
-
-[GPIO module](octowire.gpio)
-
-
------------------------------
-## octowire.i2c module
-
-The I2C protocol class.
-
-[I2C module](octowire.i2c)
-
-
------------------------------
-## octowire.logic module
-
-The Logic analyzer class.
-
-[Logic Analyzer module](octowire.logic)
-
-
------------------------------
-## octowire.spi module
-
-The SPI protocol class.
-
-[SPI module](octowire.spi)
-
-
------------------------------
 ## octowire.time module
 
 The time class (for Octowire’s internal clock).
 
 [Time module](octowire.time)
-
-
------------------------------
-## octowire.uart module
-
-The UART protocol class.
-
-[UART module](octowire.uart)
 
 
 -----------------------------
@@ -88,11 +48,19 @@ The user LED class.
 
 
 -----------------------------
-## octowire.mci module
+## octowire.gpio module
 
-The MCI (Memory Card Interface) class.
+The GPIO protocol class.
 
-[MCI module](octowire.mci)
+[GPIO module](octowire.gpio)
+
+
+-----------------------------
+## octowire.logic module
+
+The Logic analyzer class.
+
+[Logic Analyzer module](octowire.logic)
 
 
 -----------------------------
@@ -101,6 +69,38 @@ The MCI (Memory Card Interface) class.
 The PWM class.
 
 [PWM module](octowire.pwm)
+
+
+-----------------------------
+## octowire.uart module
+
+The UART protocol class.
+
+[UART module](octowire.uart)
+
+
+-----------------------------
+## octowire.spi module
+
+The SPI protocol class.
+
+[SPI module](octowire.spi)
+
+
+-----------------------------
+## octowire.i2c module
+
+The I2C protocol class.
+
+[I2C module](octowire.i2c)
+
+
+-----------------------------
+## octowire.mci module
+
+The MCI (Memory Card Interface) class.
+
+[MCI module](octowire.mci)
 
 
 -----------------------------
