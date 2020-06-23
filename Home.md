@@ -89,9 +89,17 @@ The user LED class.
 -----------------------------
 ## octowire.mci module
 
-The user LED class.
+The MCI (Memory Card Interface) class.
 
 [MCI module](octowire.mci)
+
+
+-----------------------------
+## octowire.pwm module
+
+The PWM class.
+
+[PWM module](octowire.pwm)
 
 
 -----------------------------
