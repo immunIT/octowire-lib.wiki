@@ -3,7 +3,11 @@
 # octowire.mci module
 
 MCI protocol class.
-    The MCI protocol allows access to the Octowire's Memory Card interface.
+
+The MCI protocol allows access to the Octowire's Memory Card interface.
+
+Memory cards are block devices; as such, all transfers are performed on 512-byte chunks referred to as 'blocks'. 
+    
 
     class octowire.mci.MCI(serial_instance)
         Bases: octowire.octowire.Octowire
