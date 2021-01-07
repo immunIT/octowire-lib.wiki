@@ -35,8 +35,8 @@ Setting it to an invalid pin number (16 or higher) will start the sniffing proce
 
 *samples*: The number of samples (maximum: 131072).
 
-*samplerate*: The sample rate (speed in Hz).
-1 000 000 = 1MHz (Authorized speed: 3 000 000 (3MHz), 1 000 000 (1MHz), 500 000 (500kHz), 100 000 (100kHz))
+*samplerate*: The sample rate (speed in Sample Per Second).
+1 000 000 = 1MSPS (Authorized speed: 3 000 000 (3MSPS), 1 000 000 (1MSPS), 500 000 (500kSPS), 100 000 (100kSPS))
 
 **Return**: A byterarray of samples.
 
