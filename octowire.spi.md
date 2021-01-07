@@ -39,7 +39,7 @@ OPERATION_TRANSMIT_RECEIVE = b'\x04'
 Configure the SPI bus (baudrate, clock phase and clock polarity).
 
 *baudrate*: The SPI baudrate (speed) in Hz. Default: 1MHz.
-1MHz = 1000000. Maximum of 50MHz.
+1MHz = 1000000. Minimum of 240kHz - Maximum of 60MHz.
 
 *clock_polarity*: SPI clock polarity. Default 0.
 
