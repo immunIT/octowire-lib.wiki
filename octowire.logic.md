@@ -35,8 +35,8 @@ Setting it to an invalid pin number (16 or higher) will start the sniffing proce
 
 *samples*: The number of samples (maximum: 131072).
 
-*samplerate*: The sample rate (speed in MHz).
-1 000 000 = 1MHz (maximum: 18 750 000 -> 18.75MHz)
+*samplerate*: The sample rate (speed in Hz).
+1 000 000 = 1MHz (Authorized speed: 3 000 000 (3MHz), 1 000 000 (1MHz), 500 000 (500kHz), 100 000 (100kHz))
 
 **Return**: A byterarray of samples.
 
@@ -59,7 +59,7 @@ def get_bits(b):
         arr.append((b >> i) & 1)
     return arr
 
-samplerate = 2000000
+samplerate = 1000000
 
 # Manual connection
 s_octowire = serial.Serial(port="/dev/ttyACM0", baudrate=7372800, timeout=1)
