@@ -12,7 +12,7 @@ The PWM protocol allows controlling the PWM (Pulse Width Modulation) pins of Oct
 **Table of Contents**
 
 - [Constants](#constants)
-- [set](#setfrequency1000000-duty_cycle500)
+- [set](#setfrequency20000-duty_cycle500)
 - [stop](#stop)
 - [Example](#example)
 
@@ -33,11 +33,11 @@ PWM3 = 3
 ```
 
 -----------------------------
-## set(frequency=1000000, duty_cycle=500)
+## set(frequency=20000, duty_cycle=500)
 
 Set the PWM.
 
-*frequency*: PWM frequency (0Hz to 100MHz).
+*frequency*: PWM frequency (0Hz to 60MHz).
 
 *duty_cycle*: Duty cycle in per mille (0 to 1000‰).
 
@@ -75,7 +75,7 @@ if s_octowire is not None:
 
     try:
         # Set the PWM
-        resp = pwm.set(frequency=1000000, duty_cycle=500)
+        resp = pwm.set(frequency=20000, duty_cycle=500)
         frequency, duty_cycle = struct.unpack("<LH", resp)
         print("frequency: {} / duty_cycle: {}".format(frequency, duty_cycle))
         # Wait
