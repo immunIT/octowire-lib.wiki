@@ -18,7 +18,7 @@ An abstraction level is provided by the Octowire library to allow reading and wr
 
 - [Constants](#constants)
 - [detect](#detect)
-- [transmit](#transmitdata-start_addr-keep_existing=True)
+- [transmit](##transmitdata-start_addr-keep_existingtrue)
 - [receive](#receivesize-start_addr)
 - [Example](#example)
 
