@@ -6,7 +6,9 @@ MCI protocol class.
 
 The MCI protocol allows access to the Octowire's Memory Card interface.
 
-Memory cards are block devices; as such, all transfers are performed on 512-byte chunks referred to as 'blocks'. 
+Memory cards are block devices; as such, all transfers are performed on 512-byte chunks referred to as 'blocks'.
+
+An abstraction level is provided by the Octowire library to allow reading and writing at any address 
     
 
     class octowire.mci.MCI(serial_instance)
@@ -16,8 +18,8 @@ Memory cards are block devices; as such, all transfers are performed on 512-byte
 
 - [Constants](#constants)
 - [detect](#detect)
-- [transmit](#transmitdata-start_block)
-- [receive](#receivesize-start_block)
+- [transmit](#transmitdata-start_addr-keep_existing=True)
+- [receive](#receivesize-start_addr)
 - [Example](#example)
 
 
@@ -79,25 +81,27 @@ Detect MCI interface and return 3 Bytes containing Status, Type, Version and 4 B
 
 
 -----------------------------
-## transmit(data, start_block)
+## transmit(data, start_addr, keep_existing=True)
 
 Transmit data through the MCI interface.
 
 *data*: the data (bytes) to send through the MCI interface.
 
-*start_block*: The index of the first block to write.
+*start_addr*: The address at which to start writing.
+
+*keep_existing*: If true, keep any pre-existing when writing incomplete blocks.
 
 **Return**: Nothing.
 
 
 -----------------------------
-## receive(size, start_block)
+## receive(size, start_addr)
 
 Receives the number of bytes from the MCI interface.
 
 *size*: the number of bytes to receive.
 
-*start_block*: The index of the first block to receive.
+*start_addr*: The address at which to start reading.
 
 **Return**: the read bytes.
 
@@ -133,10 +137,10 @@ if s_octowire is not None:
         # Write into an SD card
         with open("test.txt", 'rb') as file:
             data = file.read()
-            mci_interface.transmit(data, 0)
+            mci_interface.transmit(data, 0x1337)
             
         # Read 65745 bytes from the SD card, starting from block 0
-        content = mci_interface.receive(65745, 0)
+        content = mci_interface.receive(65745, 0x1337)
         # Save the read bytes into "sdcard_content.txt"
         with open("sdcard_content.txt", 'wb') as file:
             file.write(content)
